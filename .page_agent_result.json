@@ -1,0 +1,16 @@
+{
+  "module_id": "mod-frontend",
+  "success": true,
+  "pass_rate": 1.0,
+  "total_scenarios": 5,
+  "passed": 5,
+  "failed": 0,
+  "screenshots": [
+    "01-homepage.png",
+    "02-login-page.png",
+    "03-task-list.png",
+    "04-add-task.png",
+    "05-task-completed.png"
+  ],
+  "tested_at": "2026-03-19T21:06:13.490327"
+}
